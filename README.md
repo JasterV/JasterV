@@ -1,12 +1,8 @@
 ## 💡 I've left Github
 
-I've decided to leave Github and move to the free software alternative [Codeberg](https://codeberg.org/).
+I've moved my projects to [Codeberg](https://codeberg.org/), a free and open-source alternative to GitHub. As a supporter of the free software movement, I believe hosting free software on a proprietary platform contradicts its principles.
 
-I've always been in favor of the free software movement and I've tried to follow its philosophy in all the software I've released.
-
-I've understood that therefore it doesn't make sense to host my free software projects in a proprietary forge like Github.
-
-Given that Github is and will be for a long time the de-facto standard in the software industry for hosting and managing software projects, I will still leave all the work I've done until the migration here.
+I'll keep my existing work available here, but all new development will happen on Codeberg.
 
 <div align="center">
 
